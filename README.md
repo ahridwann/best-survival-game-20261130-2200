@@ -1,17 +1,18 @@
-# Ember Isle — a survival game
+# best-survival-game-20261130-2200
 
-[![make.fun](https://make.fun/api/badge/best-survival-game-20261130-2200)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![make.fun](https://make.fun/api/badge/best-survival-game-20261130-2200?ref=kc98nxwf)](https://make.fun/bounty/best-survival-game-20261130-2200?ref=kc98nxwf)
-[![Play on make.fun](https://make.fun/api/badge/best-survival-game-20261130-2200?label=play)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/ahridwann/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/ahridwann/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
-Stranded on **Ember Isle**, a volcanic island. Gather wood, stone and berries,
-craft a campfire, a shelter and a spear, survive three days of hunger, cold
-nights, wolves and storms — then build a signal fire and escape.
+Ember Isle — a survival game. Stranded on a volcanic island: gather wood, stone and berries, craft a campfire, a shelter and a spear, survive three days of hunger, cold nights, wolves and storms — then build a signal fire and escape.
 
-## How to play
+## Run it
 
-Open `game/index.html` in a desktop browser (or `node serve.ts` and visit
-http://localhost:8080). No network needed; everything runs from local files.
+```sh
+node serve.ts
+```
+
+Then open http://localhost:8080 (or open `game/index.html` directly in a desktop browser). No network needed; everything runs from local files.
 
 | Input | Action |
 | --- | --- |
@@ -49,3 +50,7 @@ http://localhost:8080). No network needed; everything runs from local files.
 
 Original game, art, names and sounds — made for the make.fun
 `best-survival-game-20261130-2200` bounty. MIT licensed.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=kc98nxwf&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
